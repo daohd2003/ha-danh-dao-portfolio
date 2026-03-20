@@ -21,7 +21,7 @@ function App() {
 ║   📧 Email: daoha20102003@gmail.com                           ║
 ║   📱 Phone: +84 347 350 184                                   ║
 ║   💻 GitHub: github.com/daohd2003                             ║
-║   🌐 Portfolio: frecs.site                                    ║
+║   🌐 Portfolio: ha-danh-dao-portfolio.vercel.app/     ║
 ║                                                               ║
 ║   Stack: C# | .NET 8 | ASP.NET Core | SQL Server | Docker    ║
 ║   Architecture: N-Layer | Repository Pattern | DI | SOLID    ║

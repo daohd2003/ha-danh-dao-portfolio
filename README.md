@@ -330,7 +330,7 @@ npm run build
 - Email: daoha20102003@gmail.com
 - Phone: +84 347 350 184
 - GitHub: github.com/daohd2003
-- Portfolio: frecs.site
+- Portfolio: https://ha-danh-dao-portfolio.vercel.app/
 
 ## 📄 License
 
