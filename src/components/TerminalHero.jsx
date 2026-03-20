@@ -97,8 +97,8 @@ const TerminalHero = () => {
                 <div className="font-mono text-sm leading-relaxed">
                   <div className="text-green-400 mb-2">
                     {commandText}
-                    {!showResponse && showCursor && (
-                      <span className="inline-block w-2 h-4 bg-green-400 ml-1 align-middle"></span>
+                    {!showResponse && (
+                      <span className={`inline-block w-2 h-4 bg-green-400 ml-1 align-middle transition-opacity ${showCursor ? 'opacity-100' : 'opacity-0'}`}></span>
                     )}
                   </div>
 
@@ -147,10 +147,8 @@ const TerminalHero = () => {
                         </div>
                       </motion.div>
 
-                      <div className="mt-4 text-green-400">
-                        {showCursor && (
-                          <span className="inline-block w-2 h-4 bg-green-400 align-middle"></span>
-                        )}
+                      <div className="mt-4 h-4 text-green-400">
+                        <span className={`inline-block w-2 h-4 bg-green-400 align-middle transition-opacity ${showCursor ? 'opacity-100' : 'opacity-0'}`}></span>
                       </div>
                     </motion.div>
                   )}
