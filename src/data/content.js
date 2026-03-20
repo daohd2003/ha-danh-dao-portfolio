@@ -77,6 +77,8 @@ export const content = {
     },
     projects: {
       title: 'Projects',
+      sourceCode: 'Source Code',
+      liveDemo: 'Live Demo',
       items: [
         {
           id: 1,
@@ -119,11 +121,21 @@ export const content = {
         },
       ],
     },
+    github: {
+      title: 'Git Commit History',
+      totalRepos: 'Total Repositories',
+      primaryLang: 'Primary Language',
+      activeSince: 'Active Since',
+    },
     footer: {
       email: 'daoha20102003@gmail.com',
       phone: '+84 347 350 184',
       github: 'github.com/daohd2003',
       location: 'Dien Ban Tay, Da Nang',
+      emailLabel: 'EMAIL',
+      phoneLabel: 'PHONE',
+      githubLabel: 'GITHUB',
+      locationLabel: 'LOCATION',
     },
   },
   vi: {
@@ -204,6 +216,8 @@ export const content = {
     },
     projects: {
       title: 'Dự án',
+      sourceCode: 'Mã nguồn',
+      liveDemo: 'Xem Demo',
       items: [
         {
           id: 1,
@@ -246,11 +260,21 @@ export const content = {
         },
       ],
     },
+    github: {
+      title: 'Lịch sử Commit Git',
+      totalRepos: 'Tổng số Repository',
+      primaryLang: 'Ngôn ngữ chính',
+      activeSince: 'Hoạt động từ',
+    },
     footer: {
       email: 'daoha20102003@gmail.com',
       phone: '+84 347 350 184',
       github: 'github.com/daohd2003',
       location: 'Điện Bàn Tây, Đà Nẵng',
+      emailLabel: 'EMAIL',
+      phoneLabel: 'ĐIỆN THOẠI',
+      githubLabel: 'GITHUB',
+      locationLabel: 'ĐỊA CHỈ',
     },
   },
 };

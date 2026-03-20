@@ -1,13 +1,21 @@
 import { useApp } from '../contexts/AppContext';
 import ProjectCard from './ProjectCard';
+import { useScrollReveal } from '../hooks/useScrollReveal';
 
 const Projects = () => {
   const { t } = useApp();
+  const [ref, isVisible] = useScrollReveal();
 
   return (
-    <section id="projects" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-gray-50 via-purple-50 to-blue-50 dark:from-gray-800 dark:via-gray-800 dark:to-gray-900">
+    <section 
+      ref={ref}
+      id="projects" 
+      className={`py-24 px-4 sm:px-6 lg:px-8 bg-gray-800 transition-all duration-700 ${
+        isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
+      }`}
+    >
       <div className="max-w-6xl mx-auto">
-        <h2 className="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent mb-12 text-center">
+        <h2 className="text-3xl sm:text-4xl font-bold text-white mb-16 text-center font-mono">
           {t.projects.title}
         </h2>
 
